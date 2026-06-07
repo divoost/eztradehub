@@ -1,4 +1,4 @@
-/* EZ TRADE HUB - Common JS */
+/* HubOnTrade - Common JS */
 (function() {
     'use strict';
 
@@ -113,7 +113,7 @@
 
             // 이메일 본문 구성
             var lines = [
-                '※ EZ TRADE HUB 상담 신청 ※',
+                '※ HubOnTrade 상담 신청 ※',
                 '',
                 '■ 신청자 정보',
                 '이름: ' + pick('name'),
@@ -140,7 +140,7 @@
                 '접수 시각: ' + new Date().toLocaleString('ko-KR')
             ];
             var body = lines.join('\n');
-            var subject = '[EZ TRADE HUB 상담신청] ' + pick('company') + ' / ' + pick('name');
+            var subject = '[HubOnTrade 상담신청] ' + pick('company') + ' / ' + pick('name');
 
             var mailto = 'mailto:shandongyiji_88@163.com'
                 + '?subject=' + encodeURIComponent(subject)
