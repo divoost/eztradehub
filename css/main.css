@@ -63,7 +63,7 @@
 
     /* Layout */
     --container-max: 1240px;
-    --nav-height: 96px;  /* Floating pill: 64 + 16+16 margin */
+    --nav-height: 84px;  /* Floating pill: 52 + 16+16 margin (slimmed) */
 
     /* Fonts (중국 호환: 시스템 폰트 + Noto Sans SC fallback) */
     --font-sans-ko: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
@@ -245,7 +245,7 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); line-height: 1.25; fo
 /* -- Navigation (Floating Pill 스타일) -- */
 .nav {
     position: fixed; top: 16px; left: 16px; right: 16px;
-    height: 64px;
+    height: 52px;
     background: rgba(255,255,255,.92);
     backdrop-filter: saturate(180%) blur(16px);
     -webkit-backdrop-filter: saturate(180%) blur(16px);
@@ -263,7 +263,7 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); line-height: 1.25; fo
     top: 8px;
 }
 @media (max-width: 900px) {
-    .nav { top: 8px; left: 8px; right: 8px; height: 60px; border-radius: 30px; }
+    .nav { top: 8px; left: 8px; right: 8px; height: 52px; border-radius: 26px; }
 }
 .nav-inner {
     height: 100%;
@@ -289,6 +289,9 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); line-height: 1.25; fo
     font-weight: 800; color: #fff;
     font-size: 15px;
 }
+/* Header logo slimmed ~37% (×0.63): scoped to .nav so footer logo stays full-size */
+.nav .nav-logo { font-size: 12px; gap: 6px; }
+.nav .nav-logo-mark { width: 23px; height: 23px; border-radius: 6px; font-size: 9px; }
 .nav-menu {
     display: flex; gap: 4px;
     flex: 1;
